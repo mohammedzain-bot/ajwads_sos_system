@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392156144571",
+    "project_id": "aurasafe-sos-varis26",
+    "storage_bucket": "aurasafe-sos-varis26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392156144571:android:6882484ca48440013f5a9e",
+        "android_client_info": {
+          "package_name": "com.example.women_safety_sos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7p6A9rG1uHbQq6ExqkUkwNaZQkAZ1_Fg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
